@@ -1,0 +1,3 @@
+C:/Users/mrleo/CLionProjects/untitled19/cmake-build-debug/CMakeFiles/hatch_generator.dir
+C:/Users/mrleo/CLionProjects/untitled19/cmake-build-debug/CMakeFiles/edit_cache.dir
+C:/Users/mrleo/CLionProjects/untitled19/cmake-build-debug/CMakeFiles/rebuild_cache.dir
